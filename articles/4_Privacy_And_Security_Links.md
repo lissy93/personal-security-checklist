@@ -306,6 +306,7 @@ See also: [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) by @
   - [DNSLeakTest](https://www.dnsleaktest.com) - Check for and fix a DNS leak
   - [IP Leak](https://ipleak.net) - IP Leak test
   - [Am I Unique?](http://amiunique.org) - If your fingerprint is unique, then websites can track you
+  - [BOGON](https://bogon.com/other-browser) - Compare what a website sees from two browsers on the same device and connection
   - [Qualys SSL Client Test](https://clienttest.ssllabs.com:8443/ssltest/viewMyClient.html) - Check the SSL/TLS capabilities of your browser
 - **Phishing, Hacking and Abuse**
   - [VirusTotal](https://www.virustotal.com) - Analyse a suspicious web resource for malware
