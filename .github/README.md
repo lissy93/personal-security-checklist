@@ -90,6 +90,8 @@ Base: digital-defense.io/api
 /api/checklists/[name]/[point-index]
 /api/search/[searchterm]
 
+For AI clients that need live vulnerability lookups alongside this checklist, see the free zero-key [CISA KEV and NVD CVE Vulnerability MCP](https://mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) ([source](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp)).
+
 ## Contributing
 All checklist data is stored in [`personal-security-checklist.yml`](https://github.com/Lissy93/personal-security-checklist/blob/HEAD/personal-security-checklist.yml). This is pulled in the website at build-time and referenced by the API, and is also dynamically inserted into the markdown [Checklist page](https://github.com/Lissy93/personal-security-checklist/blob/HEAD/CHECKLIST.md).
 
