@@ -320,6 +320,7 @@ See also: [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) by @
 - **Public Domain and Website Scanning Tools**
   - [URL Scan](https://urlscan.io) - Scan and analyse websites, shows IP, DNS, domain and host data, as well as info about resources and requests
   - [Security Trails](https://securitytrails.com/#search) - Shows all DNS records, historical DNS data and sub domains
+  - [NetAPI](https://netapi.com/lookup-domain/) - Domain lookup (nameservers, IP, registrar, registration and expiry dates), [reverse IP lookup](https://netapi.com/lookup-ip/) and [daily domain lists](https://netapi.com/lists-all-domains/) of 1,584 TLDs, incl. newly registered and deleted domains
   - [crt.sh](https://crt.sh) - Shows current and previous SSL/ TLS certificates for a given domain, has advanced search option
   - [Virus Total](https://www.virustotal.com) - Scans any URL, web asset or file for malware
   - [DomainTools WhoIs](https://whois.domaintools.com) - Who Is Lookup. Check who registered a domain name, and find contact details
@@ -373,6 +374,7 @@ This section has moved to [here](/articles/6_Privacy_and-Security_Gadgets.md). P
   - [Abuse IP DB](https://www.abuseipdb.com) - Database of IPs reported for abuse
   - [SnusBase](https://snusbase.com) - Long standing database hosting breached data
   - [OpenPhish](https://openphish.com) - A feed of current phishing endpoints
+  - [NetAPI Compromised Feeds](https://netapi.com/compromised-ips/) - Free lists of IPs that attacked honeypot sensors in the last 48 hours, and of current [malware and phishing domains](https://netapi.com/compromised-urls/)
   - [HashToolkit](http://hashtoolkit.com) - Database of 'cracked' hashes
   - [SecLists](https://github.com/danielmiessler/SecLists) - Starter list of leaked databases, passwords, usernames etc (Great for programming)
   - [Qualys SSL Pulse](https://www.ssllabs.com/ssl-pulse/) - A continuous and global dashboard for monitoring the quality of SSL / TLS support over time across 150,000 SSL - and TLS-enabled websites, based on Alexa’s list of the most popular sites in the world
