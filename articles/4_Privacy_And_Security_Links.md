@@ -305,6 +305,7 @@ See also: [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) by @
   - [Browser Leaks](https://browserleaks.com) - Check which information is being leaked by your browser
   - [DNSLeakTest](https://www.dnsleaktest.com) - Check for and fix a DNS leak
   - [IP Leak](https://ipleak.net) - IP Leak test
+  - [AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) - Names each DNS resolver that answered your lookups and its country, to spot DNS leaving a VPN tunnel
   - [Am I Unique?](http://amiunique.org) - If your fingerprint is unique, then websites can track you
   - [Qualys SSL Client Test](https://clienttest.ssllabs.com:8443/ssltest/viewMyClient.html) - Check the SSL/TLS capabilities of your browser
 - **Phishing, Hacking and Abuse**
