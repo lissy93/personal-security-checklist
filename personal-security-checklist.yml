@@ -1798,7 +1798,10 @@
     priority: Essential
     details: >-
       Only download software from legitimate sources and check files with tools
-      like [Virus Total](https://awesome-privacy.xyz/security-tools/online-tools/virus-total) before installation.
+      like [Virus Total](https://awesome-privacy.xyz/security-tools/online-tools/virus-total).
+      For step-by-step guidance on evaluating download pages, spotting suspicious
+      ads and redirects, checking links, and assessing installers and archives
+      before opening or running them, see [Is It Safe to Download?](https://rentry.co/is-it-safe-to-download).
 
   - point: Store personal data securely
     priority: Essential
